@@ -1,0 +1,11 @@
+.about-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 25px;
+  line-height: 1.7;
+}
+
+.about-container h1,
+.about-container h2 {
+  color: #203d80;
+}

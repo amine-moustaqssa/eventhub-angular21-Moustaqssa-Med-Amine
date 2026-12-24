@@ -1,0 +1,37 @@
+.details-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.details-card {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.details-card img {
+  width: 100%;
+  max-height: 350px;
+  object-fit: cover;
+}
+
+.details-content {
+  padding: 25px;
+}
+
+.details-content h1,
+.details-content h2 {
+  color: #203d80;
+}
+
+.details-content a {
+  display: inline-block;
+  padding: 10px 15px;
+  background: #203d80;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}

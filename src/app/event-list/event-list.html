@@ -1,1 +1,49 @@
-<p>event-list works!</p>
+
+<main class="event-list">
+
+  <h1>Nos événements</h1>
+
+  <p>
+    Découvrez les activités organisées par notre association.
+  </p>
+
+  <p>
+    Mes favoris : {{ favoriteIds().length }}
+  </p>
+
+  <div class="filter-container">
+
+  <label for="category">
+    Filtrer par catégorie :
+  </label>
+
+  <select
+    id="category"
+    [value]="selectedCategory()"
+    (change)="onCategoryChange($event)">
+
+    <option value="Tous">Toutes les catégories</option>
+    <option value="Atelier">Atelier</option>
+    <option value="Conférence">Conférence</option>
+    <option value="Sport">Sport</option>
+
+  </select>
+
+</div>
+
+  <section class="events-grid">
+
+    @for (event of filteredEvents(); track event.id) {
+
+      <app-event-card
+        [event]="event"
+        [isFavorite]="favoriteIds().includes(event.id)"
+        (favoriteToggle)="toggleFavorite($event)"
+      />
+
+    } 
+
+
+  </section>
+
+</main>
